@@ -1446,6 +1446,117 @@
    "instrumental": true,
    "syncQuality": null,
    "lines": []
+  },
+  {
+   "no": 9,
+   "title": "매장 앞에서",
+   "duration": 58.752,
+   "src": "assets/audio/09.mp3",
+   "download": "09 매장 앞에서.mp3",
+   "lrc": "assets/lrc/09.lrc",
+   "instrumental": false,
+   "syncQuality": null,
+   "lines": [
+    {
+     "section": "Intro"
+    },
+    {
+     "text": "(띠링! 띠링! 레디~ 고!)"
+    },
+    {
+     "break": true
+    },
+    {
+     "section": "Chant"
+    },
+    {
+     "text": "도모! 도모! 통! 통!"
+    },
+    {
+     "text": "팔을 쭉! 다리 쭉! 빙글! 빙글!"
+    },
+    {
+     "text": "왕관 톡! 엉덩이 씰룩!"
+    },
+    {
+     "text": "도모! 도모! 띠용!"
+    },
+    {
+     "break": true
+    },
+    {
+     "section": "Chorus"
+    },
+    {
+     "text": "점프! 점프! 도모 바운스!"
+    },
+    {
+     "text": "코인! 코인! 띠링 띠링!"
+    },
+    {
+     "text": "뽑기 꽝! (으앙!) 다시 대박! (예!)"
+    },
+    {
+     "text": "찰칵! 찰칵! 도모박스!"
+    },
+    {
+     "break": true
+    },
+    {
+     "section": "Outro"
+    },
+    {
+     "text": "(게임 오버~ 하하하!) 띠용!"
+    },
+    {
+     "break": true
+    },
+    {
+     "section": "Chant"
+    },
+    {
+     "text": "도모! 도모! 통! 통!"
+    },
+    {
+     "text": "팔을 쭉! 다리 쭉! 빙글! 빙글!"
+    },
+    {
+     "text": "팔을 쭉! 다리 쭉! 빙글! 빙글!"
+    },
+    {
+     "text": "왕관 톡! 엉덩이 씰룩!"
+    },
+    {
+     "text": "도모! 도모! 띠용!"
+    },
+    {
+     "break": true
+    },
+    {
+     "section": "Chorus"
+    },
+    {
+     "text": "점프! 점프! 도모 바운스!"
+    },
+    {
+     "text": "코인! 코인! 띠링 띠링!"
+    },
+    {
+     "text": "뽑기 꽝! (으앙!) 다시 대박! (예!)"
+    },
+    {
+     "text": "찰칵! 찰칵! 도모박스!"
+    },
+    {
+     "break": true
+    },
+    {
+     "section": "Outro"
+    },
+    {
+     "text": "(게임 오버~ 하하하!) 띠용!"
+    }
+   ]
   }
  ]
 }
